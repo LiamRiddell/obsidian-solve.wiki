@@ -2,4 +2,6 @@
 	* [[Providers]]
 		* [[Core Providers]]
 			* [[Arithmetic]]
+			* [[Datetime]]
 		* [[Community Providers]]
+			* [[Developing Community Provider]]
