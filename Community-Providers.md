@@ -1,0 +1,3 @@
+Community Providers introduce a dynamic layer to Solve's capabilities. These providers extend Solve's functionality and are integrated as extensions, allowing other Obsidian Plugin creators to register them. We'll delve into the specifics of Community Providers in more detail later.
+
+For most users, Core Providers will be their primary point of interest. These providers offer an immediate and robust set of functionalities, making complex calculations and conversions effortlessly accessible. As we explore the versatile world of Solve, you'll find that Core Providers provide an outstanding foundation for enhancing your note-taking experience. 🚀🧠
