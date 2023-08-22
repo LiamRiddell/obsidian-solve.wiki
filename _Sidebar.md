@@ -1,2 +1,3 @@
 * [[Home]]
-  * [[Providers 🌟🔍]]
+  * [[Providers]]
+      * [[Arithmetic]]
