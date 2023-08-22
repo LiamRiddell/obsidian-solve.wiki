@@ -1,1 +1,1 @@
-Welcome to the obsidian-solve wiki!
+Welcome to the Obsidian Solve Wiki! 🎉
