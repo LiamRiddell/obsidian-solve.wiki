@@ -6,4 +6,6 @@ Get ready to explore a universe of calculations, conversions, and automated magi
 
 Buckle up, adventurers, and let's embark on a journey to elevate your note-taking to extraordinary heights! 🚀📚
 
+# Table of Contents
+
 1. [[Providers 🌟🔍]]
