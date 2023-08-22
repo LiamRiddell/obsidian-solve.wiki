@@ -5,3 +5,5 @@ Navigate through our user-friendly sections to explore a wealth of information, 
 Get ready to explore a universe of calculations, conversions, and automated magic that'll transform the way you interact with your notes. Whether you're on a quest to streamline your workflow, dive into mathematical mysteries, or embrace the art of automation, Obsidian Solve has you covered.
 
 Buckle up, adventurers, and let's embark on a journey to elevate your note-taking to extraordinary heights! 🚀📚
+
+[[Providers 🌟🔍]]
