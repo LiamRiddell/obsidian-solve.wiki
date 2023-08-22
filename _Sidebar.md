@@ -1,3 +1,5 @@
 * [[Home]]
-  * [[Providers]]
-      * [[Arithmetic]]
+	* [[Providers]]
+		* [[Core Providers]]
+			* [[Arithmetic]]
+		* [[Community Providers]]
