@@ -1,4 +1,6 @@
-The Arithmetic Functions Provider builds upon the foundation of the Basic Arithmetic Provider, enhancing the capabilities of Obsidian Solve. This advanced set of mathematical functions allows you to perform more complex calculations and manipulations, all seamlessly integrated into your note-taking experience.
+The Functions Arithmetic Provider builds upon the foundation of the Basic Arithmetic Provider, enhancing the capabilities of Obsidian Solve. 
+
+This advanced set of mathematical functions allows you to perform more complex calculations and manipulations, all seamlessly integrated into your note-taking experience.
 
 Each function in this provider extends the range of mathematical operations you can perform within Obsidian Solve. From trigonometric functions to logarithmic operations, these functions offer a versatile toolkit for your mathematical needs.
 
