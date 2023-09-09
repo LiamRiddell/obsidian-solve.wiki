@@ -1,50 +1,54 @@
-The Vector Arithmetic Provider offers specialized functionality for vector-based mathematics. Unlike its sibling, the Functions Arithmetic Provider, the Vector Arithmetic Provider is a custom provider that's not built on top of the Basic Arithmetic Provider. It caters to the unique use case of vector operations.
+Here's an enhanced presentation of your documentation on the Vector Arithmetic Provider:
 
-### Supported Dimensions
+---
 
-Currently, the Vector Arithmetic Provider supports three types of vectors:
+**Embarking on a Vector Odyssey**
 
-- **2D Vectors**: Represented as `vec2(X, Y)` or `(X, Y)`
-- **3D Vectors**: Represented as `vec3(X, Y, Z)` or `(X, Y, Z)`
-- **4D Vectors**: Represented as `vec4(X, Y, Z, W)` or `(X, Y, Z, W)`
+Step into a realm where vectors reign supreme! The Vector Arithmetic Provider beckons you into the universe of vector mathematics, providing tools tailored for vectorial majesty. While its kin, the Functions Arithmetic Provider, builds upon the foundation of Basic Arithmetic, this particular provider stands apart, catering to the specialized nuances of vector operations.
 
-### Supported Operations
+### The Dimensions of Possibility 📐
 
-All vector types support the following mathematical operations:
+Unfurling before you are the dimensions supported by the Vector Arithmetic Provider:
 
-- Addition
-- Subtraction
-- Multiplication
-- Division
+- **2D Vectors**: Envisioned as `vec2(X, Y)` or simply `(X, Y)`
+- **3D Vectors**: Portrayed as `vec3(X, Y, Z)` or `(X, Y, Z)`
+- **4D Vectors**: Painted as `vec4(X, Y, Z, W)` or `(X, Y, Z, W)`
 
-### Vector 2D
+### Mathematical Dance of Vectors 🕺🏻
 
-Vector 2D enables 2D vector mathematics. You can define a 2D vector in two ways:
+All vector types gracefully waltz through these mathematical operations:
 
-1. Using `vec2(X, Y)`
-2. Using `(X, Y)`
+- **Addition**: The art of combining vectors.
+- **Subtraction**: The elegance of withdrawing vectors.
+- **Multiplication**: The magnificence of scaling vectors.
+- **Division**: The finesse of partitioning vectors.
 
-#### Example
+### Vector 2D - The Planar Realm 🌍
+
+Dive into the plane of 2D vector mathematics, where you can craft vectors in two distinctive styles:
+
+1. `vec2(X, Y)`
+2. `(X, Y)`
+
+#### Glimpses 🌌
 
 ```php
-// Vector 2D Example
+// Vector 2D Illustration
 (4, 3)
 ```
 
-In this example, `(4, 3)` defines a 2D vector with an `X` component of `4` and a `Y` component of `3`.
-
-You can perform operations on these vectors as well:
+In this snippet, `(4, 3)` brings to life a 2D vector, with `X` whispering `4` and `Y` murmuring `3`.
 
 ```php
-// Vector 2D Division Example
+// Vector 2D Division Glimpse
 (4, 3) / (2, 1.5)
 ```
 
-The output of this operation is `(2, 2)`.
+This dance results in the harmonious `(2, 2)`.
 
-#### Supported Functions
+#### Arcane Functions 🎩
 
-Vector 2D also supports various functions, including:
+Vector 2D isn't just about magnitude and direction; it's enchanted with functions like:
 
 - LengthSq
 - DistanceSq
@@ -56,47 +60,45 @@ Vector 2D also supports various functions, including:
 - Cross
 - Lerp
 
-### Vector 3
+### Vector 3 - Delving into Depth 🌊
 
-Vector 3 enables 3D vector mathematics. You can define a 3D vector in two ways:
+Sail into the oceanic expanse of 3D vector mathematics. Conjure these vectors using:
 
-1. Using `vec3(X, Y, Z)`
-2. Using `(X, Y, Z)`
+1. `vec3(X, Y, Z)`
+2. `(X, Y, Z)`
 
-#### Example
+#### Glimpses 🌌
 
 ```php
-// Vector 3D Example
+// Vector 3D Illustration
 (1, 2, 3)
 ```
 
-In this example, `(1, 2, 3)` defines a 3D vector with an `X` component of `1`, a `Y` component of `2`, and a `Z` component of `3`.
+This vignette conjures a 3D vector with `X` whispering `1`, `Y` singing `2`, and `Z` echoing `3`.
 
-You can perform operations on these vectors similarly to Vector 2D.
+#### Arcane Functions 🎩
 
-#### Supported Functions
+Functions for Vector 3 are yet to be etched in the annals of this provider.
 
-(Vector 3 functions to be added)
+### Vector 4 - Journey Beyond the Horizon 🌌
 
-### Vector 4
+Venture into the vast void with 4D vector mathematics. Craft these vectors as:
 
-Vector 4 enables 4D vector mathematics. You can define a 4D vector in two ways:
+1. `vec4(X, Y, Z, W)`
+2. `(X, Y, Z, W)`
 
-1. Using `vec4(X, Y, Z, W)`
-2. Using `(X, Y, Z, W)`
-
-#### Example
+#### Glimpses 🌌
 
 ```php
-// Vector 4D Example
+// Vector 4D Illustration
 (1, 2, 3, 4)
 ```
 
-In this example, `(1, 2, 3, 4)` defines a 4D vector with an `X` component of `1`, a `Y` component of `2`, a `Z` component of `3`, and a `W` component of `4`.
+In this canvas, `(1, 2, 3, 4)` paints a 4D vector with dimensions singing in `1`, `2`, `3`, and `4`.
 
-You can perform operations on these vectors similarly to Vector 2D.
+#### Arcane Functions 🎩
 
-#### Supported Functions
+For the 4D vectors, the magic is weaved through functions like:
 
 - LengthSq
 - DistanceSq

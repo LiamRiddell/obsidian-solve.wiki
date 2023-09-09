@@ -1,29 +1,25 @@
-The basic arithmetic provider is your entry point into Solve's world of calculations. This foundational provider deals with basic math equations and operates based on the PEMDAS order of precedence. If you're new to this, start by exploring the supported operations and recognized keywords. You have the flexibility to combine symbols and words for your convenience.
+Step into the vast cosmos of calculations with the basic arithmetic provider as your guiding star. This cornerstone provider doesn't just handle math equations; it elegantly weaves through them, respecting the sacred PEMDAS order. If this realm feels new, allow yourself to meander through the supported operations and cherished keywords. With an amalgamation of symbols and words at your disposal, crafting your equations becomes pure art.
 
-## Supported Primitives
-Before we dive into the realm of arithmetic operations, let's explore the fundamental building blocks, or "primitives," that form the foundation of your calculations:
+## Supported Primitives 📚
 
-1. **Positive Number:** Represented as a regular number without a sign, e.g., 123.
+Before we waltz into the ballroom of arithmetic operations, it's imperative we understand the dancers, or "primitives," that make the dance so mesmerizing:
 
-2. **Negative Number:** Indicated by a minus sign before the number, e.g., -45.
+1. **Positive Number:** A quintessential number that stands tall without any sign, much like 123.
+2. **Negative Number:** A bit dramatic, always flaunting its minus sign, like -45.
+3. **Math Constants:** The VIPs of the math world, featuring stars like E (Euler's number) and Pi (π).
+4. **Hex Numbers:** A tad cryptic, always swaggering around with the 0x prefix followed by hexadecimal elegance, such as 0x2A.
+5. **Number:** The most versatile of the lot, comfortably embracing both whole and fractional numbers.
 
-3. **Math Constants:** Includes the well-known constants E (Euler's number) and Pi (π). These constants hold special significance in mathematical calculations.
-
-4. **Hex Numbers:** Utilizes the 0x prefix followed by hexadecimal digits, e.g., 0x2A.
-
-5. **Number:** Encompasses both fractional and whole numbers, providing flexibility for diverse calculations.
-
-## Supported Math Constants
+## Constants of Mathematics 🌌
 
 | Description | Value         |
 | ----------- | ------------- |
-| Pi          | 3.1415926536  |
-| E           | 2.7182818285  |
+| Pi (π)      | 3.1415926536  |
+| E (Euler)   | 2.7182818285  |
 
+## Unveiling Operations 🎭
 
-## Supported Operations
-
-Explore the realm of arithmetic through our user-friendly table. The chart not only showcases operation symbols but also highlights the words you can use for each operation. The table follows a logical order, allowing you to understand calculations step by step.
+Dive into the arithmetic ocean using our enlightening table as your diving board. Not only does it showcase the illustrious operation symbols, but it also eloquently translates them into words, ensuring a smooth swim from shallow shores to deeper depths.
 
 | Operation      | Symbol/Word                                   |
 | -------------- | --------------------------------------------- |
@@ -34,106 +30,106 @@ Explore the realm of arithmetic through our user-friendly table. The chart not o
 | Multiplication | \*, times by, times, multiply by, multiply    |
 | Division       | /, divide by, divide                          |
 | Modulo         | %, modulo, mod                                |
-| Exponent       | ^, to the power of, power of, exponent, prime | 
+| Exponent       | ^, to the power of, power of, exponent, prime |
 
-### **Left Shift Operation**
+### **Left Shift Operation** ➡
 
-The Left Shift operation, represented by `<<`, allows you to shift the bits of a number to the left by a specified number of positions. This operation is commonly used in binary arithmetic.
+Embark on a journey with the Left Shift, symbolized by `<<`. This operation lets you nudge the bits of a number, making them take a step to the left.
 
 ```php
-// Example
+// Example 📝
 2 << 1
 ```
 
-In this example, the binary representation of `2` is `10`. Shifting the bits to the left by `1` position results in `100`, which is `4` in decimal notation.
+Decode this, and you’ll realize that the binary of `2` is `10`. A simple leftward nudge by `1` transforms it to `100`, or `4` in our everyday decimal world.
 
 ---
 
-### **Right Shift Operation**
+### **Right Shift Operation** ⬅
 
-The Right Shift operation, represented by `>>`, is similar to the Left Shift but shifts the bits to the right. It's used to divide a number by powers of two.
+The Right Shift, bearing the `>>` insignia, is the counterpart to the Left Shift but prefers to slide to the right. It's your secret key to halving numbers by powers of two.
 
 ```php
-// Example
+// Example 📝
 16 >> 2
 ```
 
-In this example, the binary representation of `16` is `10000`. Shifting the bits to the right by `2` positions results in `100`, which is `4` in decimal notation.
+Here, the binary tale of `16` is told as `10000`. When the narrative shifts to the right by `2`, it morphs into `100`, or the decimal `4`.
 
 ---
 
-### **Addition Operation**
+### **Addition Operation** ➕
 
-The Addition operation, represented by `+`, `plus`, `add`, or `and`, allows you to sum two or more numbers.
+Embrace the art of combining numbers with the Addition operation, which responds to `+`, `plus`, `add`, or even `and`.
 
 ```php
-// Example
+// Example 📝
 5 + 3
 ```
 
-In this example, `5 + 3` equals `8`.
+Combine, and you'll receive a shiny `8`.
 
 ---
 
-### **Subtraction Operation**
+### **Subtraction Operation** ➖
 
-The Subtraction operation, represented by `-`, `minus`, `remove`, or `subtract`, lets you subtract one number from another.
+Unravel the magic of taking away with the Subtraction operation, known by `-`, `minus`, `remove`, or `subtract`.
 
 ```php
-// Example
+// Example 📝
 10 - 7
 ```
 
-In this example, `10 - 7` equals `3`.
+In this arithmetic tale, `10 - 7` leaves behind a `3`.
 
 ---
 
-### **Multiplication Operation**
+### **Multiplication Operation** ✖
 
-The Multiplication operation, represented by `*`, `times by`, `times`, `multiply by`, or `multiply`, allows you to multiply two or more numbers.
+Unfold the mysteries of growth with the Multiplication operation, which goes by `*`, `times by`, `times`, `multiply by`, or `multiply`.
 
 ```php
-// Example
+// Example 📝
 4 * 6
 ```
 
-In this example, `4 * 6` equals `24`.
+Here, `4 * 6` blossoms into `24`.
 
 ---
 
-### **Division Operation**
+### **Division Operation** ➗
 
-The Division operation, represented by `/`, `divide by`, or `divide`, enables you to divide one number by another.
+Navigate the waters of partition with the Division operation, symbolized by `/`, `divide by`, or `divide`.
 
 ```php
-// Example
+// Example 📝
 12 / 3
 ```
 
-In this example, `12 / 3` equals `4`.
+Set sail, and you'll discover that `12 / 3` docks at `4`.
 
 ---
 
-### **Modulo Operation**
+### **Modulo Operation** 0️⃣
 
-The Modulo operation, represented by `%`, `modulo`, or `mod`, returns the remainder when one number is divided by another.
+Dive into the world of remainders with the Modulo operation, represented by `%`, `modulo`, or `mod`.
 
 ```php
-// Example
+// Example 📝
 17 % 5
 ```
 
-In this example, `17 % 5` equals `2` since the remainder of `17` divided by `5` is `2`.
+Plunge deeper, and you'll find that `17 % 5` bubbles up as `2`.
 
 ---
 
-### **Exponent Operation**
+### **Exponent Operation** ⭐
 
-The Exponent operation, represented by `^`, `to the power of`, `power of`, `exponent`, or `prime`, raises a number to a certain power.
+Elevate your numbers with the Exponent operation, signified by `^`, `to the power of`, `power of`, `exponent`, or `prime`.
 
 ```php
-// Example
+// Example 📝
 2 ^ 3
 ```
 
-In this example, `2 ^ 3` equals `8` as `2` raised to the power of `3` is `8`.
+In this celestial ascent, `2 ^ 3` soars to reach the summit of `8`.
