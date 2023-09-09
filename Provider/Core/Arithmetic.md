@@ -3,4 +3,3 @@ The central arithmetic provider in Obsidian Solve has been thoughtfully divided 
 1. [[Basic]]
 2. [[Functions]]
 3. [[Vector]]
-4. [[Percentage]]

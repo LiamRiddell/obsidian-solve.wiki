@@ -6,6 +6,7 @@
 				* [[Functions]]
 				* [[Vector]]
 			* [[Datetime]]
+			* [[Percentage]]
 		* [[Community Providers]]
 			* [[Developing Community Provider]]
 	* [[Variables]]
