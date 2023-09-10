@@ -4,3 +4,4 @@ Core Providers are an integral part of the Solve experience, included by default
 
 1. [[Arithmetic]]
 2. [[Datetime]]
+3. [[Percentage]]
