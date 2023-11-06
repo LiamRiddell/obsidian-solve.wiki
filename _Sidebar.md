@@ -7,6 +7,7 @@
 				* [[Vector]]
 			* [[Datetime]]
 			* [[Percentage]]
+			* [[Units Of Measurement]]
 		* [[Community Providers]]
 			* [[Developing Community Provider]]
 	* [[Variables]]
