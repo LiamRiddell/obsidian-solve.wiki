@@ -6,3 +6,4 @@ Core Providers are an integral part of the Solve experience, included by default
 2. [[Datetime]]
 3. [[Percentage]]
 4. [[Units Of Measurement]]
+5. [[Dice]]

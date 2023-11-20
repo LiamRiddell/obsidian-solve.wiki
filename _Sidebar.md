@@ -8,6 +8,7 @@
 			* [[Datetime]]
 			* [[Percentage]]
 			* [[Units Of Measurement]]
+			* [[Dice]]
 		* [[Community Providers]]
 			* [[Developing Community Provider]]
 	* [[Variables]]
