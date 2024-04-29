@@ -11,12 +11,12 @@ However, it's important to be aware of some guidelines and considerations when w
 Here's an example to illustrate variable usage:
 
 ```php
-$x = 100
-$y = 20
-$x * $y
+:x = 100
+:y = 20
+:x * :y
 ```
 
-In this example, `$x` is assigned the value of `100`, and `$y` is assigned the value of `20`. The equation `$x * $y` results in `2000`.
+In this example, `:x` is assigned the value of `100`, and `:y` is assigned the value of `20`. The equation `:x * :y` results in `2000`.
 
 **Warning:** Variables can only be used on the screen where they are declared, and their scope is limited to that context. This design approach is intentional to optimize performance and prevent potential issues in larger documents.
 
